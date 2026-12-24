@@ -4,15 +4,6 @@
   "private": true,
   "description": "FadeHost test fixture: a websocket echo server with no dependencies.",
   "type": "module",
-  "scripts": {
-    "start": "node index.js"
-  },
-  "engines": {
-    "node": ">=20"
-  },
-  "dependencies": {
-    "discord.js": "^14.22.1",
-    "dotenv": "^17.2.0",
-    "ms": "^2.1.3"
-  }
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
 }
